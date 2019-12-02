@@ -2,7 +2,6 @@
 
 | Sector | Dataset | Source | Reference | Usage | Year |
 | -- | -- | -- | -- | -- | -- |
-| Land | National Land Cover Database 2016 - Landcover & Imperviousness (NLCD2016) | https://s3-us-west-2.amazonaws.com/mrlc/NLCD_2016_Land_Cover_L48_20190424.zip |Yang et al. 2018 | Land classes per city zone | 2016 |
 | Land | USDA Cropland Data Layer 2016 | ftp://ftp.nass.usda.gov/download/res/2016_30m_cdls.zip | USDA National Agricultural Statistics Service Cropland Data Layer 2016 | Land classes per city zone | 2016 |
 | Water | CLM v4.5 base layer | Received and archived by Chris from Min Chen on 2019 August 16. | Oleson et al. 2013 | Irrigated crops per city zone | 2000 |
 | Water | Estimated Use of Water in the United States County-Level Data for 2015 | https://www.sciencebase.gov/catalog/item/get/5af3311be4b0da30c1b245d8 | Dieter et al. 2018. | County level water use for public supply, domestic, irrigation, thermoelectric power, industrial, mining, livestock, and aquaculture | 2015 |
