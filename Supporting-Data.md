@@ -1,15 +1,24 @@
 ## The following are datasets that are supported by the `teleconnect` package:
 
-| Sector | Dataset | Source | Reference | Usage | Year |
-| -- | -- | -- | -- | -- | -- |
-| Land | USDA Cropland Data Layer 2016 | ftp://ftp.nass.usda.gov/download/res/2016_30m_cdls.zip | USDA National Agricultural Statistics Service Cropland Data Layer 2016 | Land classes per city zone | 2016 |
-| Water | CLM v4.5 base layer | Received and archived by Chris from Min Chen on 2019 August 16. | Oleson et al. 2013 | Irrigated crops per city zone | 2000 |
-| Water | Estimated Use of Water in the United States County-Level Data for 2015 | https://www.sciencebase.gov/catalog/item/get/5af3311be4b0da30c1b245d8 | Dieter et al. 2018. | County level water use for public supply, domestic, irrigation, thermoelectric power, industrial, mining, livestock, and aquaculture | 2015 |
-| Water | Existing Hydropower Assests Plant Dataset FY2019 | https://hydrosource.ornl.gov/sites/default/files/inline-files/EHA_Public_PlantFY2019_GIS_0.zip | Johnson et al. 2019 | Existing hydropower dams | 2019 |
-| Water | Global Reservoir and Dams Database | http://sedac.ciesin.columbia.edu/pfs/grand.html | Lehner et al. 2011 | Hydropower dam and reservoir locations | 2011 |
-| Energy | The UCS EW3 Energy-Water Database V1.3 | https://www.ucsusa.org/ | NA | Water and energy data for US power plants | 2012 |
-| Water | City Water Map (version 2.2) | https://knb.ecoinformatics.org/view/doi:10.5063/F1J67DWR | McDonald et al. 2016 | fill | 2016 |
-| Water | National Hydrography Dataset (NHDPlusV2) | ftp://ftp.horizon-systems.com/NHDplus/NHDPlusV21/ | Need Reference | NA | 2014 |
+| Sector | Dataset | Reference | Usage | Year |
+| -- | -- | -- | -- | -- |
+| Energy | HIFLD - Electric Retail Service Territories ArcGIS Open Data | NA | Count the number of utilities that are served by power plants within the city's watershed | 2019 |
+| Energy | EIA Power Plant Data| NA | Map plant ID to Utility IDs | 2010 and 2015 |
+| Water | Nature Conservancy City Water Map | McDonald et al. 2016 | Count number of watersheds for each city and use the watersheds as spatial boundaries for city watershed teleconnections | 2016 |
+| Water | UCS EW3 Energy-Water Database V1.3 | Need Reference | Count number of water dependent power plants within the watershed.  | 2008 |
+| Land | USDA Cropland Data Layer 2016 | USDA National Agricultural Statistics Service Cropland Data Layer 2016 | Land classes per city zone | 2016 |
+| Land | GCAM v5.2 - Demeter | Vernon et al. 2019 | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
+
+## In Review
+| Sector | Dataset | Reference | Usage | Year |
+| -- | -- | -- | -- | -- |
+| Water | Estimated Use of Water in the United States County-Level Data for 2015 | Dieter et al. 2018. | County level water use for public supply, domestic, irrigation, thermoelectric power, industrial, mining, livestock, and aquaculture | 2015 |
+| Water | Existing Hydropower Assests Plant Dataset FY2019 | Johnson et al. 2019 | Existing hydropower dams | 2019 |
+| Water | Global Reservoir and Dams Database | Lehner et al. 2011 | Hydropower dam and reservoir locations | 2011 |
+| Water | National Hydrography Dataset (NHDPlusV2) | Need Reference | NA | 2014 |
+| Land | Development and Applications of a Comprehensive Land Use Classification and Map for the US - David M. Theobald | NA | Count number of economic land use classes within the city’s watershed | 2015 |
+| Land | FOA GCAM Crop Classes | NA | Reclassify crop class raster to GCAM Classes. | NA |
+
 
  
 
@@ -22,6 +31,10 @@
 * McDonald RI, Weber KF, Padowski J, Boucher T, Shemie D. 2016. Estimating watershed degradation over the last century and its impact on water-treatment costs for the world's large cities. Proceedings of the National Academy of Sciences 113: 9117-9122.
 * Mekonnen, M.M. & Hoekstra, A.Y. (2011a) The green, blue and grey water footprint of crops and derived crop products, Hydrology and Earth System Sciences, 15(5): 1577-1600.
 * Mekonnen, M.M. & Hoekstra, A.Y. (2011b) National water footprint accounts: the green, blue and grey water footprint of production and consumption, Value of Water Research Report Series No.50, UNESCO-IHE, Delft, the Netherlands.
-* USDA National Agricultural Statistics Service Cropland Data Layer. 2016. Published crop-specific data layer [Online]. Available at http://nassgeodata.gmu.edu/CropScape/ (accessed 01Aug2019). USDA-NASS, Washington, DC.
 * Yang, L.,  Jin, S.,  Danielson, P., Homer, C., Gass, L., Case, A., Costello, C., Dewitz, J., Fry, J., Funk, M., Grannemann, B., Rigge, M. and G. Xian. 2018.  A New Generation of the United States National Land Cover Database: Requirements, Research Priorities, Design, and Implementation Strategies, p. 108–123.
 
+* “Electric Retail Service Territories.” Homeland Infrastructure Foundation-Level Data (HIFLD), September 23, 2019. https://hifld-geoplatform.opendata.arcgis.com/datasets/c4fd0b01c2544a2f83440dab292f0980_0.
+* “U.S. Energy Information Administration - EIA - Independent Statistics and Analysis.” Form EIA-860 Detailed Data with Previous Form Data (EIA-860A/860B), 3 Sept. 2019, https://www.eia.gov/electricity/data/eia860/.
+* McDonald RI, Weber KF, Padowski J, Boucher T, Shemie D. 2016. Estimating watershed degradation over the last century and its impact on water-treatment costs for the world's large cities. Proceedings of the National Academy of Sciences 113: 9117-9122.
+* USDA National Agricultural Statistics Service Cropland Data Layer. 2016. Published crop-specific data layer [Online]. Available at http://nassgeodata.gmu.edu/CropScape/ (accessed 01Aug2019). USDA-NASS, Washington, DC.
+* “The UCS EW3 Energy-Water Database V1.3.” The Union of Concerned Scientists, June 1, 2019. https://www.ucsusa.org/.
