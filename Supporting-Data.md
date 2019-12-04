@@ -9,7 +9,7 @@
 | Water | National Anthropogenic Barrier Dataset (NABD) | [5] | Count number of flood control dams within the city’s watersheds | 2012 |
 | Land | USDA Cropland Data Layer 2016 | [6] | Land classes per city zone | 2016 |
 | Land | Development and Applications of a Comprehensive Land Use Classification and Map for the US | [7] | Count number of economic land use classes within the city’s watershed | 2013 |
-| Land | FAO GCAM crop classes - GCAM data system v1.0 | [8] | Reclassify crop class raster to GCAM classes | 2018 |
+| Land | FAO_ag_items_PRODSTAT.csv - GCAM data system v1.0 | [8] | Reclassify crop class raster to GCAM classes | 2018 |
 | Land | GCAM v5.2 - Demeter | Vernon et al. 2019 | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
  
 
