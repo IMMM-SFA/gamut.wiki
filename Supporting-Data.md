@@ -10,7 +10,7 @@
 | Land | USDA Cropland Data Layer 2016 | [6] | Land classes per city zone | 2016 |
 | Land | Development and Applications of a Comprehensive Land Use Classification and Map for the US | [7] | Count number of economic land use classes within the city’s watershed | 2013 |
 | Land | FAO GCAM crop classes - GCAM data system v1.0 | [8] | Reclassify crop class raster to GCAM classes | 2018 |
-| Land | GCAM v5.2 - Demeter | Vernon et al. 2019 | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
+| Land | GCAM v5.2 - Demeter | [9] | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
  
 
 ## References
@@ -23,3 +23,4 @@
 * [6] USDA National Agricultural Statistics Service Cropland Data Layer. 2016. Published crop-specific data layer [Online]. Available at http://nassgeodata.gmu.edu/CropScape/ (accessed 01Aug2019). USDA-NASS, Washington, DC.
 * [7] Theobald DM (2014) Development and Applications of a Comprehensive Land Use Classification and Map for the US. PLoS ONE 9(4): e94628. https://doi.org/10.1371/journal.pone.0094628
 * [8] Bond-Lamberty, B., Snyder, A., Dorheim, K., Horrowitz, R., Cui, R., et al. 2018, May 19. JGCRI/gcamdata: GCAM Data System Version 1.0 (Version v1.0). Zenodo. http://doi.org/10.5281/zenodo.1249932
+* [9] Vernon, C., & Kim, S. (2019). GCAM Version 2 Reference Scenario with Water Constraints Downscaled with Demeter to 5-arcmin (Irrigated, Rain-fed) (Version v1.0.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.3563156
