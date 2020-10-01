@@ -12,7 +12,7 @@
 | Land | FAO GCAM crop classes - GCAM data system v1.0 | [8] | Reclassify crop class raster to GCAM classes | 2018 |
 | Land | GCAM v5.2 - Demeter | [9] | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
 | Water | US Watershed Transfer Dataset | [10] | Count the number of transfers from one watershed to another. | 2020 |
-| Land | USA Climate Regions | [11] | Count the number of climate regions that watershed reaches. | NA |
+| Land | USA Climate Regions | [11] | Count the number of climate regions that watershed reaches. | 2017 |
 | Other | USA Census Population Data | [12] | Get population data for each city. | 2010 |
 | Water | USGS HUC4 Dataset | [13] | Use HUC4 to connect to reach codes. | NA |
 | Water | Urban Water Blueprint Dataset | [14] | Use watersheds, withdrawals, and city centroid shapefiles to conduct teleconnect analysis. | NA |
@@ -30,3 +30,7 @@
 * [7] Theobald DM (2014) Development and Applications of a Comprehensive Land Use Classification and Map for the US. PLoS ONE 9(4): e94628. https://doi.org/10.1371/journal.pone.0094628
 * [8] Bond-Lamberty, B., Snyder, A., Dorheim, K., Horrowitz, R., Cui, R., et al. 2018, May 19. JGCRI/gcamdata: GCAM Data System Version 1.0 (Version v1.0). Zenodo. http://doi.org/10.5281/zenodo.1249932
 * [9] Vernon, C., & Kim, S. (2019). GCAM Version 2 Reference Scenario with Water Constraints Downscaled with Demeter to 5-arcmin (Irrigated, Rain-fed) (Version v1.0.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.3563156
+* [11] Kottek, M., J. Grieser, C. Beck, B. Rudolf, and F. Rubel, 2017: World Map of the Köppen-Geiger climate classification updated. Meteorol. Z., 15, 259-263. DOI: 10.1127/0941-2948/2006/0130.
+* [13] USGS. Watershed Boundary Dataset. 2018. https://www.usgs.gov/core-science-systems/ngp/national-hydrography/access-national-hydrography-products.
+* [14] McDonald, R.I. and D. Shemie, Urban Water Blueprint: Mapping
+conservation solutions to the global water challenge. 2014, The Nature Conservancy: Washington, D.C. http://water.nature.org/waterblueprint/#/intro=true.
