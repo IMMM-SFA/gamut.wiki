@@ -12,11 +12,11 @@
 | Land | FAO GCAM crop classes - GCAM data system v1.0 | [8] | Reclassify crop class raster to GCAM classes | 2018 |
 | Land | GCAM v5.2 - Demeter | [9] | Count the number of irrigated vs rain-fed crops within the city’s watersheds | 2015 |
 | Water | US Watershed Transfer Dataset | [10] | Count the number of transfers from one watershed to another. | 2020 |
-| Water | USA Demeter Dataset | [11] | Count number of irrigated crops and calculate the amount of water used for irrigation. | NA |
-| Land | USA Climate Regions | [12] | Count the number of climate regions that watershed reaches. | NA |
-| Other | USA Census Population Data | [13] | Get population data for each city. | 2010 |
-| Water | USGS HUC4 Dataset | [14] | Use HUC4 to connect to reach codes. | NA |
-| Water | Urban Water Blueprint Dataset | [15] | Use watersheds, withdrawals, and city centroid shapefiles to conduct teleconnect analysis. | NA |
+| Land | USA Climate Regions | [11] | Count the number of climate regions that watershed reaches. | NA |
+| Other | USA Census Population Data | [12] | Get population data for each city. | 2010 |
+| Water | USGS HUC4 Dataset | [13] | Use HUC4 to connect to reach codes. | NA |
+| Water | Urban Water Blueprint Dataset | [14] | Use watersheds, withdrawals, and city centroid shapefiles to conduct teleconnect analysis. | NA |
+| Water | EPA Waste Flow Dataset | [15] | Calculate waste flow within watersheds. | NA |
  
 
 ## References
