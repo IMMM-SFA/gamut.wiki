@@ -16,7 +16,8 @@
 | Other | USA Census Population Data | [12] | Get population data for each city. | 2010 |
 | Water | USGS HUC4 Dataset | [13] | Use HUC4 to connect to reach codes. | NA |
 | Water | Urban Water Blueprint Dataset | [14] | Use watersheds, withdrawals, and city centroid shapefiles to conduct teleconnect analysis. | NA |
-| Water | EPA Waste Flow Dataset | [15] | Calculate waste flow within watersheds. | NA |
+| Water | EPA Waste Flow Dataset | [15] | Calculate waste flow within watersheds. | 2012 |
+| Other | US Population Raster | [16] | Calculate population within watershed. | 2010 |
  
 
 ## References
@@ -34,3 +35,5 @@
 * [13] USGS. Watershed Boundary Dataset. 2018. https://www.usgs.gov/core-science-systems/ngp/national-hydrography/access-national-hydrography-products.
 * [14] McDonald, R.I. and D. Shemie, Urban Water Blueprint: Mapping
 conservation solutions to the global water challenge. 2014, The Nature Conservancy: Washington, D.C. http://water.nature.org/waterblueprint/#/intro=true.
+* [15] EPA. Clean Watersheds Needs Survey (CWNS). 2012. https://www.epa.gov/cwns/clean-watersheds-needs-survey-cwns-2012-report-and-data
+* [16] Falcone, J.A., 2016, U.S. block-level population density rasters for 1990, 2000, and 2010: U.S. Geological Survey data release, http://dx.doi.org/10.5066/F74J0C6M.
