@@ -33,6 +33,7 @@
 * [9] Vernon, C., & Kim, S. (2019). GCAM Version 2 Reference Scenario with Water Constraints Downscaled with Demeter to 5-arcmin (Irrigated, Rain-fed) (Version v1.0.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.3563156
 * [11] Kottek, M., J. Grieser, C. Beck, B. Rudolf, and F. Rubel, 2017: World Map of the Köppen-Geiger climate classification updated. Meteorol. Z., 15, 259-263. DOI: 10.1127/0941-2948/2006/0130.
 * [13] USGS. Watershed Boundary Dataset. 2018. https://www.usgs.gov/core-science-systems/ngp/national-hydrography/access-national-hydrography-products.
+* [12] United States Census Bureau / American FactFinder. “City Population” 2010 Census. U.S. Census Bureau, 2010.
 * [14] McDonald, R.I. and D. Shemie, Urban Water Blueprint: Mapping
 conservation solutions to the global water challenge. 2014, The Nature Conservancy: Washington, D.C. http://water.nature.org/waterblueprint/#/intro=true.
 * [15] EPA. Clean Watersheds Needs Survey (CWNS). 2012. https://www.epa.gov/cwns/clean-watersheds-needs-survey-cwns-2012-report-and-data
